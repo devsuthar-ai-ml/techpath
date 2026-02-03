@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Play, CheckCircle, Clock, Flame, Target, Award } from 'lucide-react';
-import { useProgress } from '../contexts/ProgressContext';
+import { useProgress } from '../../contexts/ProgressContext';
 
 const DailyChallenge = () => {
   const { userProgress, updateStreak } = useProgress();

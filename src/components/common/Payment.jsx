@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useAuth } from '../contexts/AuthContext';
+import { useAuth } from '../../contexts/AuthContext';
 import { CreditCard, CheckCircle, XCircle } from 'lucide-react';
 
 const Payment = ({ plan, onSuccess, onCancel }) => {
@@ -36,7 +36,7 @@ const Payment = ({ plan, onSuccess, onCancel }) => {
     try {
       // Initialize Razorpay
       const options = {
-        key: process.env.REACT_APP_RAZORPAY_KEY_ID,
+        key: import.meta.env.VITE_RAZORPAY_KEY_ID,
         amount: selectedPlan.price * 100, // Amount in paisa
         currency: 'INR',
         name: 'TechPath',

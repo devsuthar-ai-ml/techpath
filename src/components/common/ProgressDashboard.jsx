@@ -1,4 +1,4 @@
-import { useProgress } from '../contexts/ProgressContext';
+import { useProgress } from '../../contexts/ProgressContext';
 import { Trophy, Target, Flame, Code, Award, TrendingUp } from 'lucide-react';
 
 const ProgressDashboard = () => {

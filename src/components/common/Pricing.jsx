@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Check, Crown, Zap, Star } from 'lucide-react';
-import { useAuth } from '../contexts/AuthContext';
+import { useAuth } from '../../contexts/AuthContext';
 import Payment from './Payment';
 
 const Pricing = () => {

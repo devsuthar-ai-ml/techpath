@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useProgress } from '../contexts/ProgressContext';
+import { useProgress } from '../../contexts/ProgressContext';
 import { User, Settings, Bell, Shield, LogOut } from 'lucide-react';
 
 const UserProfile = () => {
